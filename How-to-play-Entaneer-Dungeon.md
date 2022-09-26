@@ -41,3 +41,13 @@
 
 โดยต้องผ่านด่านทั้งหมด 3 ด่าน
 
+![Stage 1 Example](https://user-images.githubusercontent.com/75652796/192223300-bcd6467d-b91a-46f4-a43f-03dce3226b51.jpg)
+![Stage_2_Complete](https://user-images.githubusercontent.com/75652796/192223317-9da7c4fd-588a-446c-a2a3-45086281064d.jpg)
+![Stage_3_complete](https://user-images.githubusercontent.com/75652796/192223314-4d8f0365-6669-45db-966c-27c362c50bd4.jpg)
+
+## Team
+
+
+
+
+
