@@ -70,11 +70,17 @@
 ![Boss](https://user-images.githubusercontent.com/75652796/192444122-6d0d8c26-748a-44c9-9f9d-a180592377de.jpg)
 
 * Designer
+
   -design ธีมเกม
+
   -design ตัวละคร
+
   -design monsters
+
   -design boss
+
   -design ด่าน
+
   -เลือก sound game
 
 * Tester
