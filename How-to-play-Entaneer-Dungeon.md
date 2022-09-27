@@ -106,8 +106,9 @@ Entaneer Duengeon: https://scratch.mit.edu/projects/736910776/
 
 * Tester
 
-นาย
+นาย กรฤทธิ์ ปั้นนพศรี 650610744 (หนุน)
 
+![Non](https://user-images.githubusercontent.com/75652796/192526200-b24db218-b52a-4dfc-b75e-78c511f30430.jpg)
 
 
 * Programmer
